@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Neha | Web Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ---------- GLOBAL ---------- */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+body{
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:#fff;
+  scroll-behavior:smooth;
+}
+section{
+  padding:80px 10%;
+}
+
+/* ---------- NAVBAR ---------- */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  backdrop-filter: blur(10px);
+  background:rgba(255,255,255,0.08);
+  z-index:1000;
+}
+nav h2{
+  color:#00eaff;
+}
+nav a{
+  color:#fff;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:500;
+}
+nav a:hover{
+  color:#00eaff;
+}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:60vh;
+  display:flex;
+  align-items:center;
+  margin-top:100px;
+}
+.hero h1{
+  font-size:3.5rem;
+}
+.hero h1 span{
+  background:linear-gradient(to right,#00eaff,#00ff9d);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero p{
+  margin:20px 0;
+  font-size:1.1rem;
+  opacity:0.9;
+}
+.btn{
+  padding:12px 30px;
+  background:#00eaff;
+  color:#000;
+  border:none;
+  border-radius:30px;
+  font-weight:600;
+  cursor:pointer;
+  text-align:center;
+  display:inline-block;
+  text-decoration:none;
+}
+.btn:hover{
+  background:#00ff9d;
+}
+
+/* ---------- ABOUT ---------- */
+.about{
+  background:rgba(255,255,255,0.05);
+  border-radius:20px;
+  padding:50px;
+}
+
+/* ---------- SKILLS ---------- */
+.skill-box {
+  padding: 25px;
+  margin-bottom: 20px;
+  border-left: 5px solid #111;
+  border-radius: 6px;
+}
+.skill-box h3 {
+  margin-bottom: 10px;
+  color:aliceblue;
+}
+.skill-box p {
+  color:white;
+  line-height: 1.7;
+}
+
+/* ---------- PROJECTS ---------- */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+.card{
+  background:rgba(255,255,255,0.08);
+  padding:25px;
+  border-radius:20px;
+  transition:0.4s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  background:rgba(255,255,255,0.15);
+}
+
+/* ---------- CONTACT ---------- */
+.contact input, .contact textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:10px;
+  outline:none;
+}
+
+/* ---------- FOOTER ---------- */
+.footer{
+  background:rgba(0,0,0,0.45);
+  padding:60px 10% 20px;
+}
+.footer-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+}
+.footer-box h3{
+  color:#00eaff;
+  margin-bottom:15px;
+}
+.footer-box h4{
+  margin-bottom:15px;
+}
+.footer-box p,
+.footer-box a{
+  color:#fff;
+  font-size:0.95rem;
+  opacity:0.85;
+  margin-bottom:8px;
+  text-decoration:none;
+  display:block;
+}
+.footer-box a:hover{
+  color:#00ff9d;
+}
+.social a{
+  display:inline-block;
+  font-size:1.3rem;
+  margin-right:10px;
+}
+.footer-bottom{
+  text-align:center;
+  margin-top:40px;
+  opacity:0.7;
+  font-size:0.9rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:768px){
+  .hero h1{
+    font-size:2.5rem;
+  }
+  nav{
+    flex-direction:column;
+  }
+}
+.brand {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  height: 35px;
+  width: auto;
+  margin-right: 8px;
+}
+</style>
+</head>
+
+<body>
+<nav>
+  <div class="brand">
+    <img src="images/weboralogo.jpeg" alt="Webora Logo" class="logo">
+    <h2>webora</h2>
+  </div>
+
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>Hi, I'm <span>Neha Krishnamoorthy</span><br>Web Developer</h1>
+    <p>
+      I design and develop clean, responsive, and user-friendly websites using modern web technologies.
+      <br>
+      My work focuses on performance, clarity, and strong visual structure to deliver reliable digital
+      experiences that support business goals and create a strong online presence.
+    </p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about">
+    <h2>About Me</h2><br>
+    <p>
+     I am a professional web developer specializing in creating clean, responsive, and user-friendly
+     websites that deliver meaningful digital experiences. I focus on building well-structured designs
+     that balance aesthetics and functionality, ensuring smooth performance across all devices.
+     With a strong understanding of modern web technologies, I develop websites that support business
+     goals and enhance online presence. I value clarity, consistency, and attention to detail in every
+     project I work on. My approach is centered on understanding client requirements and transforming
+     ideas into reliable, high-quality web solutions that make a lasting impact.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills & Expertise</h2>
+
+  <div class="skill-box">
+    <h3>Frontend Development</h3>
+    <p>
+      I specialize in building clean, responsive, and visually balanced user interfaces using
+      modern frontend technologies. My focus is on creating structured layouts that adapt smoothly
+      across different screen sizes while maintaining design consistency and clarity.
+    </p>
+    <p>
+      Every interface is developed with usability in mind, ensuring intuitive navigation,
+      readable content, and a professional visual flow that enhances the overall user experience.
+    </p>
+  </div>
+
+  <div class="skill-box">
+    <h3>UI Implementation</h3>
+    <p>
+      I translate design concepts into functional web layouts with careful attention to spacing,
+      typography, and alignment. This approach helps create interfaces that feel clean, organized,
+      and easy to interact with.
+    </p>
+    <p>
+      My implementation process ensures that visual elements work together seamlessly, delivering
+      a polished interface that supports both aesthetic appeal and practical usability.
+    </p>
+  </div>
+
+  <div class="skill-box">
+    <h3>Performance & Responsiveness</h3>
+    <p>
+      I develop websites that are optimized for speed and responsiveness, ensuring fast load times
+      and smooth interactions across mobile, tablet, and desktop devices.
+    </p>
+    <p>
+      Performance and accessibility are key priorities, allowing users to experience consistent
+      functionality regardless of browser or device type.
+    </p>
+  </div>
+
+  <div class="skill-box">
+    <h3>Tools & Workflow</h3>
+    <p>
+      I follow a structured development workflow that emphasizes clean code, maintainability, and
+      scalability. Version control tools are used to manage changes and ensure organized project
+      development.
+    </p>
+    <p>
+      This workflow allows efficient collaboration, reliable updates, and long-term stability for
+      every website I deliver.
+    </p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2><br>
+  <div class="projects">
+    <div class="card">
+      <h3>Business Website</h3>
+      <hr>
+      <p>A modern business website created to present services and brand identity in a clear
+      and professional manner, featuring responsive design, smooth navigation, and a
+      user-friendly structure across all devices.</p>
+    </div>
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <hr>
+      <p>A professional personal portfolio website designed to showcase skills and projects
+      through a clean, responsive layout with consistent styling, clear content structure,
+      and a strong focus on usability and visual clarity.</p>
+    </div>
+    <div class="card">
+      <h3>Service Based Website</h3>
+      <hr>
+      <p>A service-focused website built to communicate offerings clearly using structured
+      layouts, responsive design, and intuitive navigation to help users understand services
+      quickly and engage with confidence.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact">
+    <input type="text" placeholder="Your Name">
+    <input type="text" placeholder="Age">
+    <input type="text" placeholder="Business">
+    <input type="number" placeholder="Phone Number">
+    <input type="email" placeholder="Enter Email">
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <a href="#" class="btn" onclick="sendWhatsApp()">Send Message</a>
+  </div>
+</section>
+
+<hr>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box">
+      <h3>webora</h3>
+      <p>
+        Professional Web Developer creating modern, responsive and
+        high-quality websites that help businesses grow online.
+      </p>
+    </div>
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-box">
+      <h4>Services</h4>
+      <p>Website Design</p>
+      <p>Frontend Development</p>
+      <p>Landing Pages</p>
+      <p>Portfolio Websites</p>
+    </div>
+    <div class="footer-box">
+      <h4>Contact</h4>
+      <p>📧 nehashree9345email.com</p>
+      <p>📞 +91 9345929279</p>
+      <p>📍 India</p>
+      <div class="social">
+        <a href="#">🌐</a>
+        <a href="#">💼</a>
+        <a href="#">📷</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Neha | Web Developer. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp JS -->
+<script>
+function sendWhatsApp() {
+  let name = document.querySelector('input[placeholder="Your Name"]').value;
+  let age = document.querySelector('input[placeholder="Age"]').value;
+  let business = document.querySelector('input[placeholder="Business"]').value;
+  let phone = document.querySelector('input[placeholder="Phone Number"]').value;
+  let email = document.querySelector('input[placeholder="Enter Email"]').value;
+  let message = document.querySelector('textarea').value;
+
+  let whatsappMessage =
+    `Name: ${name}%0A` +
+    `Age: ${age}%0A` +
+    `Business: ${business}%0A` +
+    `Phone: ${phone}%0A` +
+    `Email: ${email}%0A` +
+    `Message: ${message}`;
+
+  let whatsappNumber = "919345929279"; // Your WhatsApp number
+  window.open(`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`, "_blank");
+}
+</script>
+
+</body>
+</html>
